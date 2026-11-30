@@ -9,6 +9,7 @@ Each report covers findings with working patches and CWE classification.
 
 | Repo | Description | Date |
 |------|-------------|------|
+| [audit-zulip-20261130](https://github.com/mutsuumii/audit-zulip-20261130) | Security review of zulip/zulip — 2 issues | 2026-11-30 |
 | [audit-aiohttp-20261128](https://github.com/mutsuumii/audit-aiohttp-20261128) | Security review of aio-libs/aiohttp — 9 issues | 2026-11-28 |
 | [audit-beast-20261120](https://github.com/mutsuumii/audit-beast-20261120) | Security review of boostorg/beast — 10 issues | 2026-11-20 |
 | [audit-caddy-20261120](https://github.com/mutsuumii/audit-caddy-20261120) | Security review of caddyserver/caddy — 2 issues | 2026-11-20 |
@@ -28,12 +29,11 @@ Each report covers findings with working patches and CWE classification.
 | [audit-Cosmos-20261112](https://github.com/mutsuumii/audit-Cosmos-20261112) | Security audit of CosmosOS/Cosmos (3,236 stars) — 5 vulnerab | 2026-11-12 |
 | [audit-aos-ce-20261112](https://github.com/mutsuumii/audit-aos-ce-20261112) | Security audit of unicity-aos/aos-ce (8,458 stars) — 1 vulne | 2026-11-12 |
 | [audit-express-20261111](https://github.com/mutsuumii/audit-express-20261111) | Security audit of expressjs/express (69,622 stars) — 4 vulne | 2026-11-11 |
-| [audit-socket.io-20261111](https://github.com/mutsuumii/audit-socket.io-20261111) | Security audit of socketio/socket.io (63,243 stars) — 3 vuln | 2026-11-11 |
 
 ## Stats
 
-- Audits published: 41
-- Last updated: 2026-11-28 08:59 UTC
+- Audits published: 42
+- Last updated: 2026-11-30 09:36 UTC
 
 ## Scope
 
