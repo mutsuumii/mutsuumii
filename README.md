@@ -9,6 +9,7 @@ Each report covers findings with working patches and CWE classification.
 
 | Repo | Description | Date |
 |------|-------------|------|
+| [audit-Chicago95-20261206](https://github.com/mutsuumii/audit-Chicago95-20261206) | Security review of grassmunk/Chicago95 — 32 issues | 2026-12-06 |
 | [audit-redis-20261205](https://github.com/mutsuumii/audit-redis-20261205) | Security review of redis/redis — 237 issues | 2026-12-05 |
 | [audit-zulip-20261130](https://github.com/mutsuumii/audit-zulip-20261130) | Security review of zulip/zulip — 2 issues | 2026-11-30 |
 | [audit-aiohttp-20261128](https://github.com/mutsuumii/audit-aiohttp-20261128) | Security review of aio-libs/aiohttp — 9 issues | 2026-11-28 |
@@ -28,12 +29,11 @@ Each report covers findings with working patches and CWE classification.
 | [audit-glib-20261113](https://github.com/mutsuumii/audit-glib-20261113) | Security audit of GNOME/glib (1,775 stars) — 401 vulnerabili | 2026-11-13 |
 | [audit-openssl-20261112](https://github.com/mutsuumii/audit-openssl-20261112) | Security audit of openssl/openssl (31,424 stars) — 474 vulne | 2026-11-12 |
 | [audit-Cosmos-20261112](https://github.com/mutsuumii/audit-Cosmos-20261112) | Security audit of CosmosOS/Cosmos (3,236 stars) — 5 vulnerab | 2026-11-12 |
-| [audit-aos-ce-20261112](https://github.com/mutsuumii/audit-aos-ce-20261112) | Security audit of unicity-aos/aos-ce (8,458 stars) — 1 vulne | 2026-11-12 |
 
 ## Stats
 
-- Audits published: 43
-- Last updated: 2026-12-05 09:37 UTC
+- Audits published: 44
+- Last updated: 2026-12-06 10:10 UTC
 
 ## Scope
 
