@@ -9,6 +9,7 @@ Each report covers findings with working patches and CWE classification.
 
 | Repo | Description | Date |
 |------|-------------|------|
+| [audit-libuv-20261215](https://github.com/mutsuumii/audit-libuv-20261215) | Security review of libuv/libuv — 107 issues | 2026-12-15 |
 | [audit-cookiecutter-flask-20261212](https://github.com/mutsuumii/audit-cookiecutter-flask-20261212) | Security review of cookiecutter-flask/cookiecutter-flask — 1 | 2026-12-12 |
 | [audit-celery-20261209](https://github.com/mutsuumii/audit-celery-20261209) | Security review of celery/celery — 12 issues | 2026-12-09 |
 | [audit-Chicago95-20261206](https://github.com/mutsuumii/audit-Chicago95-20261206) | Security review of grassmunk/Chicago95 — 32 issues | 2026-12-06 |
@@ -28,12 +29,11 @@ Each report covers findings with working patches and CWE classification.
 | [audit-django-cms-20261114](https://github.com/mutsuumii/audit-django-cms-20261114) | Security audit of django-cms/django-cms (10,680 stars) — 17  | 2026-11-14 |
 | [audit-httpd-20261113](https://github.com/mutsuumii/audit-httpd-20261113) | Security audit of apache/httpd (4,051 stars) — 109 vulnerabi | 2026-11-13 |
 | [audit-django-rest-framework-20261113](https://github.com/mutsuumii/audit-django-rest-framework-20261113) | Security audit of encode/django-rest-framework (30,232 stars | 2026-11-13 |
-| [audit-glib-20261113](https://github.com/mutsuumii/audit-glib-20261113) | Security audit of GNOME/glib (1,775 stars) — 401 vulnerabili | 2026-11-13 |
 
 ## Stats
 
-- Audits published: 46
-- Last updated: 2026-12-14 09:31 UTC
+- Audits published: 47
+- Last updated: 2026-12-15 09:36 UTC
 
 ## Scope
 
