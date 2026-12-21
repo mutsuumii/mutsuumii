@@ -9,6 +9,7 @@ Each report covers findings with working patches and CWE classification.
 
 | Repo | Description | Date |
 |------|-------------|------|
+| [audit-qemu-20261221](https://github.com/mutsuumii/audit-qemu-20261221) | Security review of qemu/qemu — 96 issues | 2026-12-21 |
 | [audit-aiohttp-20261218](https://github.com/mutsuumii/audit-aiohttp-20261218) | Security review of aio-libs/aiohttp — 18 issues | 2026-12-18 |
 | [audit-libuv-20261215](https://github.com/mutsuumii/audit-libuv-20261215) | Security review of libuv/libuv — 107 issues | 2026-12-15 |
 | [audit-cookiecutter-flask-20261212](https://github.com/mutsuumii/audit-cookiecutter-flask-20261212) | Security review of cookiecutter-flask/cookiecutter-flask — 1 | 2026-12-12 |
@@ -28,12 +29,11 @@ Each report covers findings with working patches and CWE classification.
 | [audit-memcached-20261114](https://github.com/mutsuumii/audit-memcached-20261114) | Security audit of memcached/memcached (14,302 stars) — 203 v | 2026-11-14 |
 | [audit-wagtail-20261114](https://github.com/mutsuumii/audit-wagtail-20261114) | Security audit of wagtail/wagtail (20,726 stars) — 17 vulner | 2026-11-14 |
 | [audit-django-cms-20261114](https://github.com/mutsuumii/audit-django-cms-20261114) | Security audit of django-cms/django-cms (10,680 stars) — 17  | 2026-11-14 |
-| [audit-httpd-20261113](https://github.com/mutsuumii/audit-httpd-20261113) | Security audit of apache/httpd (4,051 stars) — 109 vulnerabi | 2026-11-13 |
 
 ## Stats
 
-- Audits published: 48
-- Last updated: 2026-12-19 09:47 UTC
+- Audits published: 49
+- Last updated: 2026-12-21 09:03 UTC
 
 ## Scope
 
