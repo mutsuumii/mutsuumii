@@ -9,6 +9,7 @@ Each report covers findings with working patches and CWE classification.
 
 | Repo | Description | Date |
 |------|-------------|------|
+| [audit-openwrt-20261223](https://github.com/mutsuumii/audit-openwrt-20261223) | Security review of openwrt/openwrt — 131 issues | 2026-12-23 |
 | [audit-libexpat-20261222](https://github.com/mutsuumii/audit-libexpat-20261222) | Security review of libexpat/libexpat — 82 issues | 2026-12-22 |
 | [audit-qemu-20261221](https://github.com/mutsuumii/audit-qemu-20261221) | Security review of qemu/qemu — 96 issues | 2026-12-21 |
 | [audit-aiohttp-20261218](https://github.com/mutsuumii/audit-aiohttp-20261218) | Security review of aio-libs/aiohttp — 18 issues | 2026-12-18 |
@@ -28,12 +29,11 @@ Each report covers findings with working patches and CWE classification.
 | [audit-kvm-guest-drivers-windows-20261115](https://github.com/mutsuumii/audit-kvm-guest-drivers-windows-20261115) | Security audit of virtio-win/kvm-guest-drivers-windows (2,76 | 2026-11-15 |
 | [audit-redis-20261115](https://github.com/mutsuumii/audit-redis-20261115) | Security audit of antirez/redis (169 stars) — 240 vulnerabil | 2026-11-15 |
 | [audit-memcached-20261114](https://github.com/mutsuumii/audit-memcached-20261114) | Security audit of memcached/memcached (14,302 stars) — 203 v | 2026-11-14 |
-| [audit-wagtail-20261114](https://github.com/mutsuumii/audit-wagtail-20261114) | Security audit of wagtail/wagtail (20,726 stars) — 17 vulner | 2026-11-14 |
 
 ## Stats
 
-- Audits published: 50
-- Last updated: 2026-12-22 09:18 UTC
+- Audits published: 51
+- Last updated: 2026-12-23 08:29 UTC
 
 ## Scope
 
