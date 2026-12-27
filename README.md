@@ -9,6 +9,8 @@ Each report covers findings with working patches and CWE classification.
 
 | Repo | Description | Date |
 |------|-------------|------|
+| [audit-LitServe-20261227](https://github.com/mutsuumii/audit-LitServe-20261227) | Security review of Lightning-AI/LitServe — 10 issues | 2026-12-27 |
+| [audit-modern-embedded-programming-course-20261226](https://github.com/mutsuumii/audit-modern-embedded-programming-course-20261226) | Security review of QuantumLeaps/modern-embedded-programming- | 2026-12-26 |
 | [audit-openwrt-20261223](https://github.com/mutsuumii/audit-openwrt-20261223) | Security review of openwrt/openwrt — 131 issues | 2026-12-23 |
 | [audit-libexpat-20261222](https://github.com/mutsuumii/audit-libexpat-20261222) | Security review of libexpat/libexpat — 82 issues | 2026-12-22 |
 | [audit-qemu-20261221](https://github.com/mutsuumii/audit-qemu-20261221) | Security review of qemu/qemu — 96 issues | 2026-12-21 |
@@ -27,13 +29,11 @@ Each report covers findings with working patches and CWE classification.
 | [audit-fory-20261116](https://github.com/mutsuumii/audit-fory-20261116) | Security review of apache/fory — 10 issues | 2026-11-16 |
 | [audit-lc3-vm-20261115](https://github.com/mutsuumii/audit-lc3-vm-20261115) | Security audit of justinmeiners/lc3-vm (2,101 stars) — 2 vul | 2026-11-15 |
 | [audit-kvm-guest-drivers-windows-20261115](https://github.com/mutsuumii/audit-kvm-guest-drivers-windows-20261115) | Security audit of virtio-win/kvm-guest-drivers-windows (2,76 | 2026-11-15 |
-| [audit-redis-20261115](https://github.com/mutsuumii/audit-redis-20261115) | Security audit of antirez/redis (169 stars) — 240 vulnerabil | 2026-11-15 |
-| [audit-memcached-20261114](https://github.com/mutsuumii/audit-memcached-20261114) | Security audit of memcached/memcached (14,302 stars) — 203 v | 2026-11-14 |
 
 ## Stats
 
-- Audits published: 51
-- Last updated: 2026-12-23 08:29 UTC
+- Audits published: 53
+- Last updated: 2026-12-27 09:18 UTC
 
 ## Scope
 
