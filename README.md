@@ -33,7 +33,7 @@ Each report covers findings with working patches and CWE classification.
 ## Stats
 
 - Audits published: 53
-- Last updated: 2026-12-28 10:08 UTC
+- Last updated: 2026-12-29 08:46 UTC
 
 ## Scope
 
