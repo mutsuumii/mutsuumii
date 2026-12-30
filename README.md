@@ -9,6 +9,7 @@ Each report covers findings with working patches and CWE classification.
 
 | Repo | Description | Date |
 |------|-------------|------|
+| [audit-CocoaHTTPServer-20261230](https://github.com/mutsuumii/audit-CocoaHTTPServer-20261230) | Security review of robbiehanson/CocoaHTTPServer — 6 issues | 2026-12-30 |
 | [audit-LitServe-20261227](https://github.com/mutsuumii/audit-LitServe-20261227) | Security review of Lightning-AI/LitServe — 10 issues | 2026-12-27 |
 | [audit-modern-embedded-programming-course-20261226](https://github.com/mutsuumii/audit-modern-embedded-programming-course-20261226) | Security review of QuantumLeaps/modern-embedded-programming- | 2026-12-26 |
 | [audit-openwrt-20261223](https://github.com/mutsuumii/audit-openwrt-20261223) | Security review of openwrt/openwrt — 131 issues | 2026-12-23 |
@@ -28,12 +29,11 @@ Each report covers findings with working patches and CWE classification.
 | [audit-libexpat-20261117](https://github.com/mutsuumii/audit-libexpat-20261117) | Security review of libexpat/libexpat — 91 issues | 2026-11-17 |
 | [audit-fory-20261116](https://github.com/mutsuumii/audit-fory-20261116) | Security review of apache/fory — 10 issues | 2026-11-16 |
 | [audit-lc3-vm-20261115](https://github.com/mutsuumii/audit-lc3-vm-20261115) | Security audit of justinmeiners/lc3-vm (2,101 stars) — 2 vul | 2026-11-15 |
-| [audit-kvm-guest-drivers-windows-20261115](https://github.com/mutsuumii/audit-kvm-guest-drivers-windows-20261115) | Security audit of virtio-win/kvm-guest-drivers-windows (2,76 | 2026-11-15 |
 
 ## Stats
 
-- Audits published: 53
-- Last updated: 2026-12-29 08:46 UTC
+- Audits published: 54
+- Last updated: 2026-12-30 09:10 UTC
 
 ## Scope
 
