@@ -9,6 +9,9 @@ Each report covers findings with working patches and CWE classification.
 
 | Repo | Description | Date |
 |------|-------------|------|
+| [audit-john-20270101](https://github.com/mutsuumii/audit-john-20270101) | Security review of openwall/john — 176 issues | 2027-01-01 |
+| [audit-curl-20270101](https://github.com/mutsuumii/audit-curl-20270101) | Security review of curl/curl — 139 issues | 2027-01-01 |
+| [audit-pony-20261231](https://github.com/mutsuumii/audit-pony-20261231) | Security review of ponyorm/pony — 12 issues | 2026-12-31 |
 | [audit-CocoaHTTPServer-20261230](https://github.com/mutsuumii/audit-CocoaHTTPServer-20261230) | Security review of robbiehanson/CocoaHTTPServer — 6 issues | 2026-12-30 |
 | [audit-LitServe-20261227](https://github.com/mutsuumii/audit-LitServe-20261227) | Security review of Lightning-AI/LitServe — 10 issues | 2026-12-27 |
 | [audit-modern-embedded-programming-course-20261226](https://github.com/mutsuumii/audit-modern-embedded-programming-course-20261226) | Security review of QuantumLeaps/modern-embedded-programming- | 2026-12-26 |
@@ -26,14 +29,11 @@ Each report covers findings with working patches and CWE classification.
 | [audit-beast-20261120](https://github.com/mutsuumii/audit-beast-20261120) | Security review of boostorg/beast — 10 issues | 2026-11-20 |
 | [audit-caddy-20261120](https://github.com/mutsuumii/audit-caddy-20261120) | Security review of caddyserver/caddy — 2 issues | 2026-11-20 |
 | [audit-frappe-20261119](https://github.com/mutsuumii/audit-frappe-20261119) | Security review of frappe/frappe — 4 issues | 2026-11-19 |
-| [audit-libexpat-20261117](https://github.com/mutsuumii/audit-libexpat-20261117) | Security review of libexpat/libexpat — 91 issues | 2026-11-17 |
-| [audit-fory-20261116](https://github.com/mutsuumii/audit-fory-20261116) | Security review of apache/fory — 10 issues | 2026-11-16 |
-| [audit-lc3-vm-20261115](https://github.com/mutsuumii/audit-lc3-vm-20261115) | Security audit of justinmeiners/lc3-vm (2,101 stars) — 2 vul | 2026-11-15 |
 
 ## Stats
 
-- Audits published: 54
-- Last updated: 2026-12-30 09:10 UTC
+- Audits published: 57
+- Last updated: 2027-01-01 10:08 UTC
 
 ## Scope
 
